@@ -1,0 +1,24 @@
+# Kredensial & konfigurasi sensitif
+.env
+.env.*
+*.secret
+*.pem
+
+# Dependensi (bisa di-install ulang)
+node_modules/
+vendor/
+
+# Build & output sementara
+dist/
+build/
+temp/
+*.log
+
+# File sistem operasi & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Pengecualian (tetap lacak file tertentu)
+!example.env
